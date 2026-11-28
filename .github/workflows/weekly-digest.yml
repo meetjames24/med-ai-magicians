@@ -1,0 +1,52 @@
+name: Weekly evidence digest
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 05:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pick config
+        run: |
+          if [ -f config/modules.json ]; then echo "CFG=config/modules.json" >> "$GITHUB_ENV";
+          else echo "CFG=config/modules.example.json" >> "$GITHUB_ENV"; fi
+
+      - name: Build digests
+        env:
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+        run: |
+          python tools/pubmed_digest.py --config "$CFG" --out digests
+          python tools/trials_watch.py --config "$CFG" --out digests
+
+      - name: Commit digests
+        run: |
+          git config user.name "digest-bot"
+          git config user.email "digest-bot@users.noreply.github.com"
+          git add digests/
+          git diff --cached --quiet || git commit -m "Evidence digest $(date -u +%F)"
+          git push
+
+      - name: Open issue (sends you an email)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          D=$(date -u +%F)
+          cat "digests/digest-$D.md" > body.md
+          printf '\n\n---\n' >> body.md
+          cat "digests/trials-$D.md" >> body.md
+          head -c 60000 body.md > body-trim.md
+          gh issue create --title "Evidence digest $D" --body-file body-trim.md

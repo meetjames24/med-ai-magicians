@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pubmed-search": {
+      "command": "uvx",
+      "args": ["pubmed-search-mcp"],
+      "env": {
+        "NCBI_EMAIL": "you@university.edu"
+      }
+    }
+  }
+}

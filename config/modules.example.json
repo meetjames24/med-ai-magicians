@@ -1,0 +1,15 @@
+{
+  "_readme": "Copy to config/modules.json and edit. 'query' is PubMed syntax (test it at pubmed.ncbi.nlm.nih.gov first). 'condition' is used by trials_watch.py. Remove publication_types to get everything.",
+  "email": "",
+  "days": 7,
+  "max_per_module": 8,
+  "country": "",
+  "publication_types": ["Randomized Controlled Trial", "Meta-Analysis", "Systematic Review", "Practice Guideline", "Guideline"],
+  "modules": [
+    {"name": "Cardiology", "query": "(heart failure[tiab] OR atrial fibrillation[tiab] OR hypertension[tiab])", "condition": "heart failure"},
+    {"name": "Endocrinology", "query": "(type 2 diabetes[tiab] OR GLP-1[tiab] OR SGLT2[tiab])", "condition": "type 2 diabetes"},
+    {"name": "Infectious disease", "query": "(sepsis[tiab] OR antimicrobial resistance[tiab])", "condition": "sepsis"},
+    {"name": "Oncology - breast", "query": "breast neoplasms[mh]", "condition": "breast cancer"},
+    {"name": "Medical education + AI", "query": "(medical education[mh] OR medical students[mh]) AND (artificial intelligence[mh] OR large language model*[tiab])", "condition": "artificial intelligence"}
+  ]
+}
