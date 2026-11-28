@@ -21,7 +21,7 @@ for _stream in (sys.stdout, sys.stderr):
         pass
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
-USER_AGENT = "med-ai-magicians/1.0 (+https://github.com/meetjames24/med-ai-magicians)"
+USER_AGENT = "med-ai-magicians/1.0 by @meetjamesmed (+https://github.com/meetjames24/med-ai-magicians)"
 
 # NCBI allows 3 requests/second without an API key, 10 with one.
 _last_call = 0.0

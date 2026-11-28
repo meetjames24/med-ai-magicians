@@ -16,3 +16,6 @@
 python3 tools/error_bank.py add
 ```
 Then open a PR with the new rows in `error-bank/errors.csv`.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

@@ -73,3 +73,6 @@ Copy any skill in [`skills/`](../skills/) as a template. Good first skills:
 - "pharm card": a fixed format for every drug you learn
 
 → Next: [Automations](05-automations.md)
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

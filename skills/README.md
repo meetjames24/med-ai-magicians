@@ -12,3 +12,6 @@
 | `lecture-to-anki` | "Make Anki cards from these slides" | Importable TSV, every card sourced |
 
 Install: `python3 scripts/install.py` (Claude Code) or upload `dist/*.zip` in the Claude app. See `docs/03-claude-app-setup.md`.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

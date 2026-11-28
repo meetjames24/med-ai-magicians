@@ -42,3 +42,6 @@ To detect a medium effect (d = 0.5) with 80% power at α = 0.05 (paired, two-sid
 ## Where to publish
 JMIR Medical Education, BMC Medical Education, Medical Teacher, MedEdPublish, or AMEE conference abstracts.
 Report using the **GREET** checklist for educational interventions.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

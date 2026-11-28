@@ -37,3 +37,6 @@ Open `course/session-1-failure-modes.md` and try the five planted-error cases.
 ## 5. Next level
 
 → [Connect Claude to PubMed and install the skills](03-claude-app-setup.md)
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

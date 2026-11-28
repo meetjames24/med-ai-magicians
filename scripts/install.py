@@ -82,7 +82,7 @@ def main() -> int:
     if not a.zips_only:
         print("Installing skills for Claude Code:")
         install_claude_code()
-    print("\nDone. Next: docs/01-quickstart.md")
+    print("\nDone. Next: docs/01-quickstart.md\nMed AI Magicians by @meetjamesmed: follow for new skills.")
     return 0
 
 

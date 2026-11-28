@@ -11,3 +11,6 @@ Plain Python 3.9+, standard library only: nothing to install.
 
 Set `NCBI_EMAIL` (NCBI asks for it) and optionally `NCBI_API_KEY` (free, raises the rate limit from 3 to 10 requests/s):
 https://www.ncbi.nlm.nih.gov/account/settings/
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

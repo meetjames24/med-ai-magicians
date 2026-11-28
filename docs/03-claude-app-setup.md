@@ -39,3 +39,6 @@ doesn't match, search the app's Settings for the word in **bold**.
 | Any AI answer you'll rely on | `ai-error-hunter` + `citation-auditor` |
 
 → Next: [Claude Code + MCP](04-claude-code-and-mcp.md)
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

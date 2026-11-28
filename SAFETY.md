@@ -32,3 +32,6 @@ Say when AI helped with an assignment, the same way you'd cite a source. Follow 
 - AI output is a **draft**, never a decision.
 - These tools are for **education**. They are not medical devices.
 - Third-party MCP servers and skills run with your permissions. Read what you install.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

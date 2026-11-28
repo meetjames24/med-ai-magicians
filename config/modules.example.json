@@ -4,12 +4,38 @@
   "days": 7,
   "max_per_module": 8,
   "country": "",
-  "publication_types": ["Randomized Controlled Trial", "Meta-Analysis", "Systematic Review", "Practice Guideline", "Guideline"],
+  "publication_types": [
+    "Randomized Controlled Trial",
+    "Meta-Analysis",
+    "Systematic Review",
+    "Practice Guideline",
+    "Guideline"
+  ],
   "modules": [
-    {"name": "Cardiology", "query": "(heart failure[tiab] OR atrial fibrillation[tiab] OR hypertension[tiab])", "condition": "heart failure"},
-    {"name": "Endocrinology", "query": "(type 2 diabetes[tiab] OR GLP-1[tiab] OR SGLT2[tiab])", "condition": "type 2 diabetes"},
-    {"name": "Infectious disease", "query": "(sepsis[tiab] OR antimicrobial resistance[tiab])", "condition": "sepsis"},
-    {"name": "Oncology - breast", "query": "breast neoplasms[mh]", "condition": "breast cancer"},
-    {"name": "Medical education + AI", "query": "(medical education[mh] OR medical students[mh]) AND (artificial intelligence[mh] OR large language model*[tiab])", "condition": "artificial intelligence"}
+    {
+      "name": "Cardiology",
+      "query": "(heart failure[majr] OR atrial fibrillation[majr] OR hypertension[majr])",
+      "condition": "heart failure"
+    },
+    {
+      "name": "Endocrinology",
+      "query": "(diabetes mellitus, type 2[majr] OR glucagon-like peptide-1 receptor agonists[majr] OR sodium-glucose transporter 2 inhibitors[majr])",
+      "condition": "type 2 diabetes"
+    },
+    {
+      "name": "Infectious disease",
+      "query": "(sepsis[majr] OR drug resistance, bacterial[majr])",
+      "condition": "sepsis"
+    },
+    {
+      "name": "Oncology - breast",
+      "query": "breast neoplasms[mh]",
+      "condition": "breast cancer"
+    },
+    {
+      "name": "Medical education + AI",
+      "query": "(medical education[mh] OR medical students[mh]) AND (artificial intelligence[mh] OR large language model*[tiab])",
+      "condition": "artificial intelligence"
+    }
   ]
 }

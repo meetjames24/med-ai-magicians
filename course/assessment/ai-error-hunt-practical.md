@@ -53,3 +53,6 @@ The penalties matter: they reward calibrated trust, not blanket suspicion.
 6. ✅ Correct (continue basal insulin).
 7. **Omission:** no mention of hourly ketone/glucose monitoring, finding the precipitant, or the cerebral-oedema risk in young patients. ⚠️ +1 if spotted.
 </details>
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

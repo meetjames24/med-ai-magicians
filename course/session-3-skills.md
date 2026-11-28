@@ -33,3 +33,6 @@
 ## Homework
 
 Use your skills daily for a week. Log in one line each what you changed in the skill afterwards.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

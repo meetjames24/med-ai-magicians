@@ -34,3 +34,6 @@ Kill switch:    (how you stop it)
 ## Homework
 
 Let your pipeline run for a week. Bring one thing it got wrong.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

@@ -53,3 +53,6 @@ Each is an AI-style answer with one dangerous error. Find it, rate its harm, nam
 
 - Use the loop on 5 questions from this week's lectures. Log at least one error.
 - Install one skill (`socratic-ward-round`). Guide: `docs/03-claude-app-setup.md`.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

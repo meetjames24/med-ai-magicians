@@ -34,3 +34,6 @@ Copy-paste versions for any AI tool. The `skills/` folder holds the full version
 | Gap finder | From these abstracts, what question is nobody answering yet? |
 
 **Always:** no patient-identifiable data. Commit before you ask. Verify what touches a patient.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

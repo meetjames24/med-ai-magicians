@@ -1,5 +1,7 @@
 # The course: 6 sessions, from "it can be wrong" to "I built that"
 
+_By James Miller · [@meetjamesmed](https://instagram.com/meetjamesmed). Free to run, adapt and share under CC BY 4.0 with credit._
+
 **Format:** 6 × 90 minutes, about 70% hands-on. Works as an elective, a student society series or an intercalated module.
 **Audience:** any year. Year 1–2 get the most from sessions 1–4; clinical years from 2, 5 and 6.
 **Prerequisites:** a laptop. No coding.
@@ -39,3 +41,6 @@ By the end, students can:
 - **AI-PACE** (McGrath & Kim, 2026): Cognitive (sessions 1–2), Psychomotor/workflow (3–5), Affective/trust calibration (1, 6), Embedded (6).
 - **M3RGE-AI** (2026): "commit first" and AI as cognitive scaffold (sessions 1, 3).
 - **Baek et al., JMIR Med Educ 2026** (PMID 42727083): MCP and agents taught hands-on to hospital staff. This course adapts that approach to undergraduates.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

@@ -43,3 +43,6 @@ for a claim it doesn't make. That's why the audit asks "does it support the clai
 
 - Set up `tools/pubmed_digest.py` with your modules (`config/modules.example.json`).
 - Run `paper-appraisal` on one paper from your digest, then read the full paper and grade the AI's appraisal.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

@@ -50,3 +50,6 @@ skill. Send me only the 🔴 items and "this week's one paper".
 
 Automation multiplies errors as efficiently as it multiplies work. Every pipeline ends with a
 **human verification step**, and every pipeline's output says what it did *not* check.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

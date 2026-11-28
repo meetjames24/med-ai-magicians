@@ -41,3 +41,6 @@ Not doing: (scope limits)
 2. The tool shows its sources to the user.
 3. Formulas show every variable and its units.
 4. A clinician or tutor checks the content before you share it beyond your team.
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

@@ -1,110 +1,186 @@
-# 🪄 Med AI Magicians
+<p align="center">
+  <img src="assets/screenshots/00-hero.png" alt="Med AI Magicians by @meetjamesmed" width="100%">
+</p>
 
-**An open-source toolkit and 6-session course that takes medical students from "AI can be wrong" to building their own AI tools, safely.**
+<p align="center">
+  <b>Open-source AI toolkit + course for medical students · by <a href="https://instagram.com/meetjamesmed">@meetjamesmed</a></b><br>
+  <img src="https://img.shields.io/badge/code-MIT-blue"> <img src="https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey"> <img src="https://img.shields.io/badge/python-3.9%2B-3776AB"> <img src="https://img.shields.io/badge/dependencies-none-brightgreen"> <img src="https://img.shields.io/badge/follow-%40meetjamesmed-8a5cf6">
+</p>
 
-Most medical schools teach one sentence about AI: *it can be wrong.* That's a warning, not a skill.
-This repo gives students and educators a **method**, a **toolkit** and an **assessment** for using AI the way the best clinicians will: fast, deep, automated, and always verified.
+---
 
-```
-COMMIT → ASK → CHALLENGE → VERIFY → LOG
-```
+## Why this exists
+
+Every medical student already uses AI. Almost none were taught **how**.
+
+The official training is usually one sentence: *"AI can be wrong."* That's a warning, not a skill. It doesn't tell you **which** answers are wrong, **how** to check them fast, or how to make AI do real work for you.
+
+| What schools teach | What you actually need |
+|---|---|
+| "AI can be wrong" | A 60-second method to **find out where it's wrong** |
+| "Check your sources" | A tool that **checks every reference for you**, live |
+| "Don't over-rely on it" | A habit that **stops it from anchoring your thinking** |
+| Nothing | Make AI **connect to PubMed**, **build your study tools**, and **run while you sleep** |
+
+**Why it matters:**
+- 🧠 **Anchoring is real.** In one study, 73% of medical students showed significant anchoring bias when shown an AI-generated differential first ([M3RGE-AI, 2026](https://mdpi.com/2076-3417/16/12/5946)).
+- 📚 **Fabricated references look exactly like real ones.** A fake PMID turns a false claim into one that *looks* checked.
+- 🏥 **Hospitals are already training staff in AI agents.** One curriculum gave 37% of its time to MCP (Baek et al., *JMIR Med Educ* 2026, PMID 42727083). Students should arrive ahead of that, not behind it.
+- ⏱️ **The students who learn this now get years of leverage.** Faster study, better research, and tools nobody else in the year has.
+
+> **The goal:** students who use AI like magicians. Fast, deep, automated, and never fooled by it.
+
+---
+
+## The method
+
+<p align="center"><img src="assets/screenshots/06-levels.png" alt="COMMIT ASK CHALLENGE VERIFY LOG and the 4 levels" width="100%"></p>
+
+**One loop for every AI answer:**
+
+| Step | Do this | Why |
+|---|---|---|
+| **1. COMMIT** | Write your own answer first (30 seconds) | Stops AI from anchoring you |
+| **2. ASK** | Use a grounded tool (your slides, PubMed) | Facts come from sources, not memory |
+| **3. CHALLENGE** | "What would make this wrong?" | AI agrees with you unless you push |
+| **4. VERIFY** | Check the 3 claims that matter | That's where harm hides |
+| **5. LOG** | Record any error you caught | Your class builds its own exam bank |
 
 ---
 
 ## What's inside
 
-| Folder | What it is | Who it's for |
-|---|---|---|
-| [`skills/`](skills/) | 8 ready-made Claude skills: ward-round tutor, differential challenger, paper appraisal, lecture → Anki, citation auditor, evidence digest, AI error hunter, OSCE patient | Students |
-| [`tools/`](tools/) | Python scripts (no installs needed): **citation auditor**, weekly **PubMed digest**, **trials watch**, **AI error bank** + quiz generator | Students, educators |
-| [`mcp/`](mcp/) | Config to connect Claude to live PubMed via MCP | Level 2+ |
-| [`.github/workflows/`](.github/workflows/) | Fork-and-go automation: a digest of new evidence emailed to you every Monday | Level 4 |
-| [`course/`](course/) | 6-session course, worksheets, the **AI error-hunt practical exam**, and a pre/post study protocol | Educators |
-| [`error-bank/`](error-bank/) | A seed bank of real AI-style errors with corrections and sources | Everyone |
-| [`docs/`](docs/) | Step-by-step setup guides | Everyone |
+### 1 · Citation auditor: catch fake references in seconds
+
+<img src="assets/screenshots/01-citation-auditor.png" alt="Citation auditor catching a fake PMID and a mismatched paper" width="100%">
+
+```bash
+python3 tools/verify_citations.py ai-answer.md
+```
+Checks every PMID and DOI live against PubMed and Crossref, and flags:
+- ❌ **NOT FOUND**: the reference was made up
+- ⚠️ **MISMATCH**: a real paper that doesn't say what the AI claims
+- 🛑 **RETRACTED**: the paper was withdrawn
 
 ---
 
-## The four levels
+### 2 · Weekly evidence digest: never miss a practice-changing paper
 
-| Level | You can… | Start here |
-|---|---|---|
-| **1 · User** | Prompt well, commit before asking, verify, log errors | [Quickstart](docs/01-quickstart.md) |
-| **2 · Connected** | Have AI query PubMed, trials and guidelines live, with real citations | [Connect Claude](docs/03-claude-app-setup.md) |
-| **3 · Builder** | Package your workflows as skills; build a study tool in an afternoon | [Claude Code + MCP](docs/04-claude-code-and-mcp.md) |
-| **4 · Orchestrator** | Agents and schedules do the routine work while you sleep | [Automations](docs/05-automations.md) |
+<img src="assets/screenshots/02-evidence-digest.png" alt="Weekly PubMed digest per module" width="100%">
+
+```bash
+python3 tools/pubmed_digest.py --config config/modules.json
+```
+New RCTs, meta-analyses and guidelines for **your** modules. Fork the repo and a free GitHub Action **emails it to you every Monday**.
 
 ---
 
-## 5-minute start
+### 3 · Trials watch: see where your field is heading
 
-**No coding (Claude app):**
-1. Download the skill zips from [Releases](../../releases), or run `python3 scripts/install.py --zips-only` and use `dist/`.
-2. Upload them in the Claude app under Settings → Skills (see [guide](docs/03-claude-app-setup.md)).
-3. Say: *"Ward round me on heart failure."*
+<img src="assets/screenshots/03-trials-watch.png" alt="New ClinicalTrials.gov registrations" width="100%">
 
-**With a terminal:**
+```bash
+python3 tools/trials_watch.py --condition "breast cancer" --country Greece --days 60
+```
+Newly registered trials, by condition and country. Today's trials are tomorrow's guidelines, and the sponsors are the people to email about research.
+
+---
+
+### 4 · AI error bank: every caught error becomes an exam question
+
+<img src="assets/screenshots/04-error-bank.png" alt="AI error bank and quiz generator" width="100%">
+
+```bash
+python3 tools/error_bank.py add             # log an error in one line
+python3 tools/error_bank.py quiz -n 10      # "spot the AI mistake" quiz
+python3 tools/error_bank.py stats           # which errors does AI make on our course?
+```
+
+---
+
+### 5 · Eight Claude skills: say one line, get a senior's method
+
+<img src="assets/screenshots/05-skills.png" alt="8 Claude skills" width="100%">
+
+| Skill | Say this | You get |
+|---|---|---|
+| `socratic-ward-round` | "Ward round me on heart failure" | Attending-style questioning, scorecard |
+| `differential-challenger` | "Here's my DDx for this case…" | Can't-miss diagnoses, anchoring check |
+| `osce-patient` | "OSCE practice: chest pain history" | Simulated patient, then marks /24 |
+| `ai-error-hunter` | "Red team this AI answer" | Claim-by-claim audit ranked by harm |
+| `citation-auditor` | "Are these references real?" | Exists · right paper · retracted · supports claim |
+| `paper-appraisal` | "Appraise PMID 42727083" | One-page appraisal, NNT, GRADE |
+| `evidence-digest` | "Anything important this week?" | 🔴 🟡 ⚪ triage of new papers |
+| `lecture-to-anki` | "Make Anki cards from these slides" | Importable deck, every card sourced |
+
+---
+
+## How to use it
+
+Pick your path. Each one builds on the one before.
+
+### 🟢 Path A: no coding (2 minutes)
+1. Download the skill zips from **[Releases](../../releases)**.
+2. In the Claude app: **Settings → Skills**, then upload them ([full guide](docs/03-claude-app-setup.md)).
+3. In **Settings → Connectors**, turn on **PubMed**.
+4. Type: *"Ward round me on heart failure."*
+
+### 🔵 Path B: terminal (10 minutes)
 ```bash
 git clone https://github.com/meetjames24/med-ai-magicians.git
 cd med-ai-magicians
-python3 scripts/install.py --check      # checks Python + API access
-python3 scripts/install.py              # installs skills for Claude Code, builds zips
-
-# Catch fabricated references in any AI answer
-python3 tools/verify_citations.py answer.md
-
-# This week's new RCTs, meta-analyses and guidelines for your modules
-cp config/modules.example.json config/modules.json   # edit your modules
-python3 tools/pubmed_digest.py --config config/modules.json
+python3 scripts/install.py --check     # checks Python and API access
+python3 scripts/install.py             # installs skills for Claude Code + builds zips
+python3 tools/verify_citations.py my-ai-answer.md
 ```
+Windows: type `python` instead of `python3`. Nothing else to install.
 
-Windows: use `python` instead of `python3`.
+### 🟣 Path C: on autopilot (15 minutes)
+1. **Fork** this repo.
+2. Copy `config/modules.example.json` to `config/modules.json` and add your modules.
+3. Go to **Actions** and run **Weekly evidence digest** once.
+4. Every Monday you get an email with new evidence and trials. ([guide](docs/05-automations.md))
+
+### 🟡 Path D: build your own tools
+Connect PubMed via MCP, write your own skills, and build a study app in 90 minutes → [Level 3 guide](docs/04-claude-code-and-mcp.md)
 
 ---
 
-## Example: the citation auditor
+## For educators: a ready-to-run course
 
-```
-$ python3 tools/verify_citations.py answer.md
+| # | Session | Students walk out with |
+|---|---|---|
+| 1 | [How AI fails](course/session-1-failure-modes.md) | Caught 4/5 planted errors |
+| 2 | [Live evidence](course/session-2-connected.md) | An evidence brief, every PMID verified |
+| 3 | [Skills](course/session-3-skills.md) | 3 personal skills |
+| 4 | [Build a tool](course/session-4-build.md) | A working, verified study tool |
+| 5 | [Automate](course/session-5-automate.md) | A weekly pipeline running |
+| 6 | [Capstone](course/session-6-capstone.md) | A tool demoed to a real department |
 
-## Citation audit: 2/4 verified
-| ✅ VERIFIED  | PMID 42727083 | Teaching Model Context Protocol, RAG, and AI Agents to a Hospital Workforce |
-| ❌ NOT FOUND | PMID 99999999 | PubMed has no record for this ID |
-| ⚠️ MISMATCH  | PMID 31000000 | Left Atrial Structure and Function… (claim was about statins and knee OA) |
-| ✅ VERIFIED  | DOI 10.2196/97822 | …                                                       |
-```
+Plus the **[AI error-hunt practical](course/assessment/ai-error-hunt-practical.md)**, an exam that grades students on *catching* AI errors, and a **[pre/post study protocol](course/research/study-protocol.md)** so your pilot can become a paper.
 
 ---
 
-## The rules (non-negotiable)
+## The rules
 
-1. **Commit first.** Write your own answer before asking AI. It protects you from anchoring and deskilling.
-2. **Verify anything that touches a patient** against a primary source: guideline, label, formulary, paper.
-3. **No patient-identifiable data** in consumer AI tools. Ever.
-4. **Log every error you catch.** Your mistakes-caught bank is worth more than your correct answers.
+1. **Commit first.** Your answer before the AI's.
+2. **Verify anything that touches a patient** against a guideline, label, formulary or paper.
+3. **No patient-identifiable data** in consumer AI. Ever.
+4. **Log every error you catch.**
 
 Full version: [SAFETY.md](SAFETY.md)
 
 ---
 
-## For educators
+## Contribute
 
-Run the course as-is, or lift single sessions. Everything is CC BY 4.0. Start with [`course/README.md`](course/README.md).
-It includes the **AI error-hunt practical**, an assessment that grades students on *catching* AI errors, and a
-[pre/post study protocol](course/research/study-protocol.md) so your pilot can become a paper.
+Wanted: new skills, error-bank entries (with sources), translations (Greek first), and module configs. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Background reading: AI-PACE (McGrath & Kim, 2026, arXiv:2602.10527), M3RGE-AI (Applied Sciences 2026), and
-Baek et al., *Teaching MCP, RAG and AI agents to a multidisciplinary hospital workforce*, JMIR Med Educ 2026;12:e97822 (PMID 42727083).
+## Credits
 
----
+Built by **James Miller · [@meetjamesmed](https://instagram.com/meetjamesmed)**: filmmaker and builder working where medicine meets AI.
+Follow **@meetjamesmed** for new skills, demos and the course in action.
 
-## Contributing
+Code: [MIT](LICENSE) · Content: [CC BY 4.0](LICENSE-CONTENT.md). Share it and adapt it, but credit **@meetjamesmed**.
 
-New skills, error-bank entries (with sources!), translations and session improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-Code: [MIT](LICENSE) · Course content, skills and docs: [CC BY 4.0](LICENSE-CONTENT.md)
-
-> This is an educational toolkit. It is not a medical device and does not give clinical advice.
-> A qualified professional must review anything AI-generated before it affects patient care.
+> Educational toolkit. Not a medical device. A qualified professional must review anything AI-generated before it affects patient care.

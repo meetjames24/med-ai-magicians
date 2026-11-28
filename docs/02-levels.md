@@ -28,3 +28,6 @@ Each level keeps the one below. A Level 4 student who skips VERIFY is just wrong
 | `paper-appraisal` | 2 | Journal club panic |
 | `evidence-digest` | 2–4 | Missing practice-changing papers |
 | `lecture-to-anki` | 3 | Hours of card-making |
+
+---
+<sub>🪄 Med AI Magicians · by [@meetjamesmed](https://instagram.com/meetjamesmed) · [github.com/meetjames24/med-ai-magicians](https://github.com/meetjames24/med-ai-magicians)</sub>

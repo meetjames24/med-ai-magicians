@@ -180,6 +180,7 @@ def to_markdown(results: list[Check]) -> str:
         )
     if bad:
         lines += ["", "**Do not trust this answer until every ❌ / ⚠️ / 🛑 row is resolved by reading the source.**"]
+    lines += ["", "_Med AI Magicians citation auditor · @meetjamesmed_"]
     return "\n".join(lines)
 
 
