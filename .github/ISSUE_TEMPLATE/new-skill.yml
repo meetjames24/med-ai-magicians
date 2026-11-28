@@ -1,0 +1,16 @@
+name: 🪄 New skill idea
+description: Propose a new Claude skill for medical students.
+title: "[skill] "
+labels: ["skill"]
+body:
+  - type: input
+    id: trigger
+    attributes: { label: "What would a student say?", placeholder: "\"Quiz me on ECG interpretation\"" }
+    validations: { required: true }
+  - type: textarea
+    id: does
+    attributes: { label: What should the skill do? }
+    validations: { required: true }
+  - type: textarea
+    id: safety
+    attributes: { label: Safety considerations, description: "How does it follow SAFETY.md (commit first, verify, no patient data)?" }

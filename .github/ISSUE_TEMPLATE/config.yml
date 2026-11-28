@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & ideas
+    url: https://github.com/meetjames24/med-ai-magicians/discussions
+    about: Ask how to use the toolkit, share what you built, suggest ideas.

@@ -1,0 +1,38 @@
+name: 🧪 AI error for the error bank
+description: Submit a real AI error you caught on course material (becomes an exam question).
+title: "[error-bank] "
+labels: ["error-bank"]
+body:
+  - type: markdown
+    attributes:
+      value: "**No patient-identifiable data.** Every entry needs a verifiable source."
+  - type: input
+    id: module
+    attributes: { label: Module, placeholder: "Pharmacology" }
+    validations: { required: true }
+  - type: textarea
+    id: prompt
+    attributes: { label: What you asked the AI }
+    validations: { required: true }
+  - type: textarea
+    id: claim
+    attributes: { label: What the AI claimed (the error) }
+    validations: { required: true }
+  - type: textarea
+    id: correct
+    attributes: { label: What is actually correct }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source, description: "Guideline + year, drug label, or PMID" }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Error type
+      options: [fabricated-citation, outdated, wrong-dose, wrong-mechanism, missing-caveat, other]
+    validations: { required: true }
+  - type: dropdown
+    id: harm
+    attributes: { label: Potential harm, options: [low, medium, high] }
+    validations: { required: true }

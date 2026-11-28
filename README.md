@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Open-source AI toolkit + course for medical students · by <a href="https://instagram.com/meetjamesmed">@meetjamesmed</a></b><br>
-  <img src="https://img.shields.io/badge/code-MIT-blue"> <img src="https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey"> <img src="https://img.shields.io/badge/python-3.9%2B-3776AB"> <img src="https://img.shields.io/badge/dependencies-none-brightgreen"> <img src="https://img.shields.io/badge/follow-%40meetjamesmed-8a5cf6">
+  <a href="https://github.com/meetjames24/med-ai-magicians/actions/workflows/ci.yml"><img src="https://github.com/meetjames24/med-ai-magicians/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <img src="https://img.shields.io/badge/code-MIT-blue"> <img src="https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey"> <img src="https://img.shields.io/badge/python-3.9%2B-3776AB"> <img src="https://img.shields.io/badge/dependencies-none-brightgreen"> <img src="https://img.shields.io/badge/follow-%40meetjamesmed-8a5cf6">
 </p>
 
 ---

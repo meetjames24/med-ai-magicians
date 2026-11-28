@@ -1,0 +1,15 @@
+name: 🐛 Bug report
+description: A tool, script or skill isn't working.
+labels: ["bug"]
+body:
+  - type: input
+    id: what
+    attributes: { label: Which tool or skill?, placeholder: "tools/verify_citations.py" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: What you ran and what happened, render: shell }
+    validations: { required: true }
+  - type: input
+    id: env
+    attributes: { label: OS and Python version, placeholder: "macOS 15, Python 3.12" }
